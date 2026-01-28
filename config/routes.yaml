@@ -9,3 +9,9 @@
 
 controllers:
     resource: routing.controllers
+
+
+hello_custom:
+ path: /salut/{nom}
+ controller: App\Controller\HelloController::salut
+ 
