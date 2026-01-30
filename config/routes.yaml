@@ -12,6 +12,6 @@ controllers:
 
 
 hello_custom:
- path: /salut/{nom}
- controller: App\Controller\HelloController::salut
+    path: /salut/{nom}
+    controller: App\Controller\HelloController::salut
  

@@ -13,17 +13,19 @@ final class HelloController extends AbstractController
     public function index(): Response
     {
         return $this->render('hello/index.html.twig', [
+            'nom' => 'Bastien',
             'message' => 'Bienvenue dans Symfony avec Twigg !',
         ]);
     }
 
-    #[Route('/hello/{nom}{prenom}', name: 'app_hello_paramètre')]
-    public function secondIndex(string $nom, string $prenom): Response
+    #[Route('/hello/{nom}{prenom}{message}', name: 'app_hello_paramètre')]
+    public function secondIndex(string $nom, string $prenom,string $message): Response
     {
 
         return $this->render('hello/index.html.twig', [
             'nom' => $nom,
             'prenom' => $prenom,
+            'message'=> $message,
         ]);
     }
 
